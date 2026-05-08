@@ -1,12 +1,18 @@
+# Engelleri Aşan Görüş: Akıllı Gözlük Tasarımı 👓🔊
 
-# Engelleri Aşan Görüş: Akıllı Gözlük Tasarımı
+Bu proje, görme engelli bireyler için Python ve OpenCV kullanılarak geliştirilmiş, yüz tanıma ve sesli geri bildirim özelliklerine sahip bir asistan sistemidir.
 
-Bu proje, görme engelli bireyler için Python ve OpenCV kullanılarak geliştirilmiş gerçek zamanlı yüz tanıma sistemini içerir. 
+## 🛠 Kullanılan Teknolojiler
+* **Python** (Temel Programlama)
+* **OpenCV** (Yüz Tanıma ve Görüntü İşleme)
+* **gTTS (Google Text-to-Speech)** (Sesli Geri Bildirim)
 
-## Kullanılan Teknolojiler
-* Python
-* OpenCV
+## 📂 Dosya Yapısı
+* `model_egitimi.py`: Yüz tanıma modelinin eğitilmesini sağlar.
+* `yuz_tanima.py`: Standart yüz tanıma algoritmasını çalıştırır.
+* `sesli_yuz_tanima.py`: Tanınan kişileri gTTS aracılığıyla sesli olarak kullanıcıya bildirir.
 
-## Kurulum
+## 🚀 Kurulum
 Gerekli kütüphaneleri yüklemek için:
-`pip install opencv-python`
+```bash
+pip install opencv-python gtts pygame
