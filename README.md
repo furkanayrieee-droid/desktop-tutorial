@@ -1,5 +1,12 @@
-# Welcome to GitHub Desktop!
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+# Engelleri Aşan Görüş: Akıllı Gözlük Tasarımı
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+Bu proje, görme engelli bireyler için Python ve OpenCV kullanılarak geliştirilmiş gerçek zamanlı yüz tanıma sistemini içerir. 
+
+## Kullanılan Teknolojiler
+* Python
+* OpenCV
+
+## Kurulum
+Gerekli kütüphaneleri yüklemek için:
+`pip install opencv-python`
